@@ -1,0 +1,31 @@
+{
+  "name": "miniprogram-automator",
+  "version": "0.1.0",
+  "description": "MCP server for WeChat Mini Program automated testing via UniApp e2e",
+  "type": "module",
+  "bin": {
+    "miniprogram-automator": "./dist/index.js"
+  },
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "miniprogram-automator": "^0.12.1",
+    "zod": "^4.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

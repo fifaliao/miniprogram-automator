@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "miniprogram-automator": {
+      "type": "local",
+      "command": ["npx", "-y", "miniprogram-automator"],
+      "enabled": true
+    }
+  }
+}
